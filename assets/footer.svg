@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="100%">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1"><stop offset="0" stop-color="#0F0C29"/><stop offset=".5" stop-color="#302B63"/><stop offset="1" stop-color="#24243E"/></linearGradient></defs>
-<rect width="1000" height="130" rx="18" fill="url(#bg)"/>
-<g opacity=".35"><path d="M0 70 Q50 40 100 70 Q150 100 200 70 Q250 40 300 70 Q350 100 400 70 Q450 40 500 70 Q550 100 600 70 Q650 40 700 70 Q750 100 800 70 Q850 40 900 70 Q950 100 1000 70 Q1050 40 1100 70 Q1150 100 1200 70 Q1250 40 1300 70 Q1350 100 1400 70 L1400 130 L0 130 Z" fill="#8A7FFF"><animateTransform attributeName="transform" type="translate" from="0 0" to="-200 0" dur="9s" repeatCount="indefinite"/></path></g>
-<g opacity=".25"><path d="M0 70 Q50 40 100 70 Q150 100 200 70 Q250 40 300 70 Q350 100 400 70 Q450 40 500 70 Q550 100 600 70 Q650 40 700 70 Q750 100 800 70 Q850 40 900 70 Q950 100 1000 70 Q1050 40 1100 70 Q1150 100 1200 70 Q1250 40 1300 70 Q1350 100 1400 70 L1400 130 L0 130 Z" fill="#C7C0FF" transform="translate(-100 14)"><animateTransform attributeName="transform" type="translate" from="-100 14" to="0 14" dur="12s" repeatCount="indefinite"/></path></g>
-<text x="500" y="52" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="17" fill="#ffffff" letter-spacing="1">stay curious. build. learn. repeat.</text>
-</svg>
